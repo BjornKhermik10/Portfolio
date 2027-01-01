@@ -138,9 +138,9 @@ a {
     display: grid;
     grid-template-columns: 1.2fr 1fr; /* text | pictures */
     gap: 3rem;
-    width: auto;
-    max-width: none;
-    margin: 2rem clamp(1rem, 3vw, 3rem) 3rem;
+    width: calc(100% - 2rem);
+    max-width: 1200px;
+    margin: 2rem auto 3rem;
     padding: 2.5rem clamp(1.5rem, 4vw, 5rem);
     align-items: start; /* required for the sticky text to work */
     background-color: var(--project-background-color, #5e1f52);
