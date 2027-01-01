@@ -169,7 +169,7 @@ a {
 
 .project-details-description {
     color: #f0e0ff;
-    font-size: clamp(1.25rem, 1.6vw, 1.9rem);
+    font-size: clamp(1rem, 1.2vw, 1.5rem);
     font-weight: 700;
     line-height: 1.5;
     text-align: left;
