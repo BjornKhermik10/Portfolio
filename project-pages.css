@@ -250,6 +250,10 @@ a {
         padding: 1.5rem 1.5rem 0;
     }
 
+    .project-details-heading--centered h1 {
+        font-size: clamp(2rem, 8vw, 2.75rem);
+    }
+
     /* Stack text above pictures */
     .project-details-layout {
         grid-template-columns: 1fr;
